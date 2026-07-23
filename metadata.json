@@ -1,0 +1,6 @@
+{
+  "name": "sambaCA.ai",
+  "description": "TNPSC & UPSC Current Affairs active learning platform with instant Tamil lookup, slide-by-slide topic breakdown, and instant quiz engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
